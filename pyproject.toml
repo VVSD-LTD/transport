@@ -1,0 +1,22 @@
+[project]
+name = "trans_ms"
+authors = [
+    { name = "Aakvatech Limited", email = "info@aakvatech.com" },
+]
+description = "App to Manage Transportation Business."
+dynamic = ["version", "dependencies"]
+
+[build-system]
+requires = ["setuptools>=66.1"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+include-package-data = true
+zip-safe = false
+
+[tool.setuptools.packages.find]
+namespaces = false
+
+[tool.setuptools.dynamic]
+version = { attr = "trans_ms.__version__" }
+dependencies = { file = ["requirements.txt"] }
