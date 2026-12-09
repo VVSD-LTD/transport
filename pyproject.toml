@@ -1,0 +1,19 @@
+[project]
+name = "trans_ms"
+authors = [
+    { name = "Aakvatech Limited", email = "info@aakvatech.com" },
+]
+description = "App to Manage Transportation Business."
+requires-python = ">=3.10"
+readme = "README.md"
+dynamic = ["version"]
+dependencies = [
+    # Frappe is installed and managed by Bench.
+]
+
+[build-system]
+requires = ["flit_core >=3.4,<4"]
+build-backend = "flit_core.buildapi"
+
+[tool.bench.frappe-dependencies]
+frappe = ">=15.0.0"
