@@ -4,7 +4,9 @@ authors = [
     { name = "Aakvatech Limited", email = "info@aakvatech.com" },
 ]
 description = "App to Manage Transportation Business."
-dynamic = ["version", "dependencies"]
+dynamic = ["version"]
+# Bench installs Frappe when initializing the environment.
+dependencies = []
 
 [build-system]
 requires = ["setuptools>=66.1"]
@@ -19,4 +21,3 @@ namespaces = false
 
 [tool.setuptools.dynamic]
 version = { attr = "trans_ms.__version__" }
-dependencies = { file = ["requirements.txt"] }
